@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Calm editorial pet heat stroke first-aid illustration showing a golden dog resting in cool shade being gently cooled with a damp towel, cool water droplets, fresh water bowl, and airflow">
+  <defs>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="shadeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#CCFBF1" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="dogFur" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E6B87A"/>
+      <stop offset="100%" stop-color="#C99252"/>
+    </linearGradient>
+    <linearGradient id="towelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0FDFA"/>
+      <stop offset="100%" stop-color="#99F6E4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm cream editorial background matching sibling illustrations -->
+  <rect width="1280" height="720" fill="#FBF8F4"/>
+
+  <!-- Subtle warm floor shadow -->
+  <ellipse cx="660" cy="596" rx="450" ry="38" fill="#EAE2D6"/>
+
+  <!-- Left muted warm sun (heat source moving away) -->
+  <g opacity="0.9">
+    <circle cx="170" cy="180" r="88" fill="#FEF3C7"/>
+    <circle cx="170" cy="180" r="56" fill="url(#sunGrad)" stroke="#B45309" stroke-width="5"/>
+    <!-- Rays -->
+    <g stroke="#D97706" stroke-width="6" stroke-linecap="round">
+      <line x1="170" y1="88" x2="170" y2="106"/>
+      <line x1="170" y1="254" x2="170" y2="272"/>
+      <line x1="78" y1="180" x2="96" y2="180"/>
+      <line x1="244" y1="180" x2="262" y2="180"/>
+      <line x1="106" y1="116" x2="119" y2="129"/>
+      <line x1="221" y1="231" x2="234" y2="244"/>
+      <line x1="234" y1="116" x2="221" y2="129"/>
+      <line x1="119" y1="231" x2="106" y2="244"/>
+    </g>
+  </g>
+
+  <!-- Transition arrow from sun to cool shade -->
+  <path d="M278 210 Q350 184 410 218" fill="none" stroke="#0F766E" stroke-width="7" stroke-dasharray="14 10" stroke-linecap="round"/>
+  <polygon points="424,225 400,228 411,206" fill="#0F766E"/>
+
+  <!-- Cool shaded canopy arch on the right -->
+  <path d="M430 595 L430 220 C430 120 550 70 840 70 L1180 70 L1180 595 Z" fill="url(#shadeGrad)"/>
+  <path d="M405 225 C460 110 610 56 860 56 L1185 56" fill="none" stroke="#0F766E" stroke-width="8" stroke-linecap="round"/>
+  <!-- Soft awning stripe detail -->
+  <path d="M420 222 C490 130 620 82 855 82 L1175 82 L1175 110 L435 110 Z" fill="#0F766E" opacity="0.14"/>
+
+  <!-- Cool breeze airflow lines -->
+  <g fill="none" stroke="#0284C7" stroke-width="6" stroke-linecap="round" opacity="0.72">
+    <path d="M890 190 Q950 165 1015 190 T1130 186"/>
+    <path d="M925 235 Q985 212 1045 235 T1155 230"/>
+    <path d="M900 280 Q950 262 1005 280"/>
+  </g>
+
+  <!-- Soft teal cooling mat -->
+  <path d="M350 538 Q650 508 985 538 Q1010 546 1002 572 Q990 594 940 598 L390 598 Q342 595 338 566 Q336 544 350 538 Z" fill="#78BDB6" stroke="#115E59" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Golden resting dog body -->
+  <g stroke="#5C3A1E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Tail -->
+    <path d="M842 478 Q925 462 945 492 Q900 532 828 518 Z" fill="url(#dogFur)"/>
+    <!-- Hind leg resting low -->
+    <path d="M775 496 Q835 516 838 552 Q838 568 790 568 L715 562 Q695 552 708 532 Z" fill="#D4A36A"/>
+    <!-- Torso -->
+    <path d="M475 470 C495 368 620 342 745 368 C822 384 855 432 848 492 C840 540 778 558 670 558 L515 558 C472 558 462 520 475 470 Z" fill="url(#dogFur)"/>
+    <!-- Soft belly highlight -->
+    <path d="M525 535 Q665 548 770 526 Q735 500 620 502 Q545 504 525 535 Z" fill="#F2D7B3" stroke="none"/>
+    <!-- Front legs resting on mat -->
+    <path d="M495 500 L435 538 Q418 550 425 566 Q435 578 468 576 L545 554 Z" fill="#E1B276"/>
+    <path d="M535 515 L488 558 Q476 570 486 582 Q502 590 536 584 L592 556 Z" fill="#D4A36A"/>
+
+    <!-- Head & panting smile -->
+    <path d="M362 396 C362 332 422 292 486 306 C532 316 558 354 550 402 C544 438 518 466 472 468 L412 466 C378 466 362 442 362 396 Z" fill="url(#dogFur)"/>
+    <!-- Floppy ear -->
+    <path d="M492 316 C540 318 564 366 554 422 C546 446 520 442 508 418 C498 394 484 352 492 316 Z" fill="#C48A4B"/>
+    <!-- Muzzle -->
+    <path d="M342 406 C340 384 364 374 402 380 C432 386 446 408 438 432 C426 456 382 460 356 444 C342 436 342 420 342 406 Z" fill="#F4DFC4"/>
+    <!-- Panting pink tongue -->
+    <path d="M372 438 Q364 468 384 474 Q404 478 408 446 Z" fill="#FB7185" stroke="#9F1239" stroke-width="4"/>
+    <!-- Nose -->
+    <ellipse cx="352" cy="402" rx="16" ry="12" fill="#292524" stroke="none"/>
+    <ellipse cx="347" cy="398" rx="5" ry="3" fill="#78716C" stroke="none"/>
+    <!-- Calm eye -->
+    <circle cx="430" cy="368" r="9" fill="#292524" stroke="none"/>
+    <circle cx="433" cy="365" r="3" fill="#FFFFFF" stroke="none"/>
+    <!-- Soft teal collar -->
+    <path d="M466 454 Q518 468 566 436" fill="none" stroke="#0F766E" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="484" cy="472" r="12" fill="#5EEAD4" stroke="#0F766E" stroke-width="4"/>
+  </g>
+
+  <!-- Damp cool towel gently draped across back/neck -->
+  <path d="M532 372 Q635 338 725 362 Q738 405 712 454 Q625 470 538 448 Q518 412 532 372 Z" fill="url(#towelGrad)" stroke="#0F766E" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M542 422 Q630 442 718 426" fill="none" stroke="#0F766E" stroke-width="6" opacity="0.65"/>
+  <path d="M538 394 Q632 374 720 388" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.8"/>
+
+  <!-- Cool water droplets floating cleanly -->
+  <g stroke="#0369A1" stroke-width="4" stroke-linejoin="round">
+    <path d="M608 262 C590 296 626 296 608 262 Z" fill="#38BDF8"/>
+    <path d="M668 218 C646 260 690 260 668 218 Z" fill="#0EA5E9"/>
+    <path d="M726 276 C710 306 742 306 726 276 Z" fill="#7DD3FC"/>
+    <path d="M472 252 C458 278 486 278 472 252 Z" fill="#38BDF8"/>
+  </g>
+
+  <!-- Fresh cool water bowl -->
+  <g transform="translate(105, 495)">
+    <path d="M18 42 L192 42 L176 98 Q105 112 34 98 Z" fill="#0F766E" stroke="#115E59" stroke-width="6" stroke-linejoin="round"/>
+    <ellipse cx="105" cy="42" rx="87" ry="18" fill="#38BDF8" stroke="#115E59" stroke-width="6"/>
+    <ellipse cx="92" cy="40" rx="44" ry="7" fill="#BAE6FD" opacity="0.8"/>
+    <!-- Subtle paw/wave icon on bowl -->
+    <path d="M84 74 Q94 64 105 74 T126 74" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+  </g>
+
+  <!-- Small thermometer badge showing safe cooling target -->
+  <g transform="translate(1005, 360)">
+    <circle cx="80" cy="80" r="76" fill="#FFFFFF" stroke="#0F766E" stroke-width="6"/>
+    <rect x="68" y="34" width="24" height="62" rx="12" fill="#E0F2FE" stroke="#0F766E" stroke-width="5"/>
+    <circle cx="80" cy="108" r="20" fill="#0EA5E9" stroke="#0F766E" stroke-width="5"/>
+    <rect x="74" y="64" width="12" height="44" rx="6" fill="#0EA5E9"/>
+    <line x1="98" y1="68" x2="112" y2="68" stroke="#0F766E" stroke-width="5" stroke-linecap="round"/>
+    <line x1="98" y1="84" x2="108" y2="84" stroke="#0F766E" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "name": "Pet & Animal Care — Emergency Guide",
+  "short_name": "Pet Care",
+  "description": "Offline-first emergency first-aid guide for pet owners covering choking, snake bites, heat stroke, poisoning, and wounds with step-by-step illustrations and one-tap vet calling.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF9F6",
+  "theme_color": "#0F766E",
+  "categories": ["medical", "lifestyle", "utilities"],
+  "icons": [
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

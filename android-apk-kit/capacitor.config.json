@@ -1,0 +1,9 @@
+{
+  "appId": "com.petanimalcare.emergency",
+  "appName": "Pet & Animal Care",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

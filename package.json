@@ -1,0 +1,11 @@
+{
+  "name": "pet-and-animal-care-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline-first emergency first-aid guide for pet owners with localhost server and downloadable APK build kit.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "serve": "node server.mjs"
+  }
+}

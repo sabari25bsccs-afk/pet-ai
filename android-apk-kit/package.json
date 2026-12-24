@@ -1,0 +1,17 @@
+{
+  "name": "pet-and-animal-care-android",
+  "version": "1.0.0",
+  "description": "Capacitor Android wrapper for Pet & Animal Care offline emergency guide.",
+  "scripts": {
+    "cap:add": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}
